@@ -80,7 +80,8 @@
 | Prompt Cleaner | 提示词清理器 | [prompt-cleaner.md](entries/prompt-cleaner.md) | 2026-08-01 | chat | new |
 | Context Splitter | 上下文拆分器 | [context-splitter.md](entries/context-splitter.md) | 2026-08-01 | chat | new |
 | AI Workflow Utility Platform | AI 工作流实用工具平台 | [ai-workflow-utility-platform.md](entries/ai-workflow-utility-platform.md) | 2026-08-01 | chat | new |
-| utility | 实用工具；效用；公用事业 | [utility.md](entries/utility.md) | 2026-08-01 | chat | new |
+| utility | 效用；实用工具；公用事业（原子：uti 拿来用） | [utility.md](entries/utility.md) | 2026-08-01 | chat | review |
+| utilities | 公用事业；一组实用工具（utility 的复数） | [utility.md](entries/utility.md) | 2026-12-04 | chat | review |
 | workflow utility | 工作流实用工具 | [workflow-utility.md](entries/workflow-utility.md) | 2026-08-03 | chat | new |
 | attention arbitrage | 注意力套利；利用注意力价差获利 | [attention-arbitrage.md](entries/attention-arbitrage.md) | 2026-08-13 | chat | new |
 | enterprise price | 企业价格（买下整家公司的代价） | [enterprise-price.md](entries/enterprise-price.md) | 2026-08-13 | chat | new |
@@ -88,6 +89,8 @@
 | plane | 平；飞机；刨子（原子：planus 平的） | [plane.md](entries/plane.md) | 2026-08-18 | chat | new |
 | ultimately | 最终；归根结底（原子：最远/最后） | [ultimately.md](entries/ultimately.md) | 2026-08-18 | chat | new |
 | clarify | 澄清；阐明；使变清（原子：clarus 弄亮/弄清） | [clarify.md](entries/clarify.md) | 2026-08-18 | chat | new |
+| chance | 机会；偶然（原子：cadere 掉下来） | [chance.md](entries/chance.md) | 2026-12-03 | chat | new |
+| unlimited | 不限量的；无限版本（拼写 un- + limit + -ed） | [unlimited.md](entries/unlimited.md) | 2026-12-04 | chat | new |
 
-打开项目后直接输入单词 / 句子 → **先翻译**，再按「中文义 / 英文解释 / 原子意思 / 词根 / 短语 / 句子」写入 `entries/`。  
+打开项目后直接输入单词 / 句子 → **先翻译**，再按「中文义 / 英文解释 / 原子意思 / 词根 / 短语 / 句子」写入 `entries/`。词根若有一整族真同源，在同一条里加「词族故事」。  
 输入句子 → 先逐句英中对照，再只把较难的词追加到本表。

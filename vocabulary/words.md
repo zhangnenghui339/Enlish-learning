@@ -90,6 +90,7 @@
 | ultimately | 最终；归根结底（原子：最远/最后） | [ultimately.md](entries/ultimately.md) | 2026-08-18 | chat | new |
 | clarify | 澄清；阐明；使变清（原子：clarus 弄亮/弄清） | [clarify.md](entries/clarify.md) | 2026-08-18 | chat | new |
 | chance | 机会；偶然（原子：cadere 掉下来） | [chance.md](entries/chance.md) | 2026-12-03 | chat | new |
+| unlimited | 不限量的；无限版本（拼写 un- + limit + -ed） | [unlimited.md](entries/unlimited.md) | 2026-12-04 | chat | new |
 
 打开项目后直接输入单词 / 句子 → **先翻译**，再按「中文义 / 英文解释 / 原子意思 / 词根 / 短语 / 句子」写入 `entries/`。词根若有一整族真同源，在同一条里加「词族故事」。  
 输入句子 → 先逐句英中对照，再只把较难的词追加到本表。

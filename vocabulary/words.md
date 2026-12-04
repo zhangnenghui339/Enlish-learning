@@ -80,7 +80,8 @@
 | Prompt Cleaner | 提示词清理器 | [prompt-cleaner.md](entries/prompt-cleaner.md) | 2026-08-01 | chat | new |
 | Context Splitter | 上下文拆分器 | [context-splitter.md](entries/context-splitter.md) | 2026-08-01 | chat | new |
 | AI Workflow Utility Platform | AI 工作流实用工具平台 | [ai-workflow-utility-platform.md](entries/ai-workflow-utility-platform.md) | 2026-08-01 | chat | new |
-| utility | 实用工具；效用；公用事业 | [utility.md](entries/utility.md) | 2026-08-01 | chat | new |
+| utility | 效用；实用工具；公用事业（原子：uti 拿来用） | [utility.md](entries/utility.md) | 2026-08-01 | chat | review |
+| utilities | 公用事业；一组实用工具（utility 的复数） | [utility.md](entries/utility.md) | 2026-12-04 | chat | review |
 | workflow utility | 工作流实用工具 | [workflow-utility.md](entries/workflow-utility.md) | 2026-08-03 | chat | new |
 | attention arbitrage | 注意力套利；利用注意力价差获利 | [attention-arbitrage.md](entries/attention-arbitrage.md) | 2026-08-13 | chat | new |
 | enterprise price | 企业价格（买下整家公司的代价） | [enterprise-price.md](entries/enterprise-price.md) | 2026-08-13 | chat | new |

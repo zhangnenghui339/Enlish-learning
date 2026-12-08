@@ -1,5 +1,13 @@
 # English Learning（单词 + AI 新闻）
 
+## 仓库定位
+
+**英语学习资料库：单词释义与词源、短语例句、句子语法解析、学习日志，以及用已学词生成 AI 新闻的模板与规则。**
+
+- **可见性：Public（公开）。**
+- 核心入口：[单词总表](vocabulary/words.md)、[词条库](vocabulary/entries/)、[句子解析](vocabulary/sentences/)、[学习日志](vocabulary/log/)。
+- `news/` 当前为预留目录；新闻生成方式见下文，已有内容以词汇与句子学习为主。
+
 打开本项目 → 在对话里**直接输入单词或句子** → AI 按固定逻辑解析并写入 `vocabulary/`。
 
 ## 你怎么用

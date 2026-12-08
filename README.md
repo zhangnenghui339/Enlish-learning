@@ -1,4 +1,4 @@
-# English Learning（单词 + AI 新闻）
+# English Learning（单词 + 双语阅读 + AI 新闻）
 
 ## 仓库定位
 
@@ -9,6 +9,13 @@
 - `news/` 当前为预留目录；新闻生成方式见下文，已有内容以词汇与句子学习为主。
 
 打开本项目 → 在对话里**直接输入单词或句子** → AI 按固定逻辑解析并写入 `vocabulary/`。
+
+## 双语阅读
+
+- [双语文章目录](reading/README.md)
+- [The Specialization Turn · Etched（专门化转折，英中对照）](reading/etched-specialization-turn-bilingual.html)：AI 推理、GPU 与专用计算架构。
+
+HTML 文件可下载后用浏览器打开；GitHub 文件页主要展示源码。
 
 ## 你怎么用
 
@@ -43,6 +50,7 @@ vocabulary/
   sentences/          ← 复杂句子存档（可选）
   inbox.md            ← 线上词粘贴
   log/                ← 按日记录
+reading/              ← 双语长文与阅读目录
 news/                 ← 每日 AI 新闻
 templates/            ← 格式模板
 .cursor/rules/        ← 打开项目自动生效的规则

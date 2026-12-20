@@ -89,6 +89,7 @@
 | ultimately | 最终；归根结底（原子：最远/最后） | [ultimately.md](entries/ultimately.md) | 2026-08-18 | chat | new |
 | clarify | 澄清；阐明；使变清（原子：clarus 弄亮/弄清） | [clarify.md](entries/clarify.md) | 2026-08-18 | chat | new |
 | deployment | 部署；上线；调遣（原子：displicare 摊开就位） | [deployment.md](entries/deployment.md) | 2026-12-20 | chat | new |
+| swarms | 一大群；蜂群；蜂拥（原子：密密地一起涌） | [swarms.md](entries/swarms.md) | 2026-12-20 | chat | new |
 
 打开项目后直接输入单词 / 句子 → **先翻译**，再按「中文义 / 英文解释 / 原子意思 / 词根 / 短语 / 句子」写入 `entries/`。  
 输入句子 → 先逐句英中对照，再只把较难的词追加到本表。

@@ -3,6 +3,10 @@
 完整解析：`entries/<word>.md`  
 怎么解析：[`METHOD.md`](METHOD.md)
 
+[翻译与易忘词](../translation/README.md) · [抽查方法](../translation/review.md)
+
+掌握列中 `new` 表示新词，`review` 表示待复习，`mastered` 表示已掌握。
+
 | Word | 一句话释义 | 条目 | 首次日期 | 来源 | 掌握 |
 |------|------------|------|----------|------|------|
 | Pilates | 普拉提（核心控制类健身） | [pilates.md](entries/pilates.md) | 2026-07-31 | chat | new |

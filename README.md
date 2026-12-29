@@ -1,20 +1,20 @@
-# English Learning（单词 + 双语阅读 + AI 新闻）
+# 学习资料与作业提示词
 
-## 仓库定位
+| 我想做什么 | 入口 |
+| --- | --- |
+| 翻译单词、短语、句子或文章 | [翻译与易忘词](translation/README.md) |
+| 记录、抽查易忘词 | [复习规则](translation/review.md) · [单词总表](vocabulary/words.md) |
+| 生成数学练习与图解 | [数学飞象作业](prompts/math/feixiang-homework.md) |
+| 制作英语作业资料 | [默写单](prompts/homework/dictation.md) · [复习单](prompts/homework/review.md) |
+| 查找或扩展提示词 | [作业提示词目录](prompts/README.md) |
 
-**英语学习资料库：单词释义与词源、短语例句、句子语法解析、学习日志，以及用已学词生成 AI 新闻的模板与规则。**
+本仓库公开。仅保存通用作业规则，学生原卷和个人作答无需上传到仓库。
 
-- **可见性：Public（公开）。**
-- 核心入口：[单词总表](vocabulary/words.md)、[词条库](vocabulary/entries/)、[句子解析](vocabulary/sentences/)、[学习日志](vocabulary/log/)。
-- `news/` 当前为预留目录；新闻生成方式见下文，已有内容以词汇与句子学习为主。
+## 翻译与学习
 
-打开本项目 → 在对话里**直接输入单词或句子** → AI 按固定逻辑解析并写入 `vocabulary/`。
+直接输入英文，AI 先给中文，再按[五块解析规范](vocabulary/METHOD.md)处理。句子先逐句英中对照，仅收录难词。说“只翻译”则不记录。
 
-## 作业提示词
-
-[全部提示词与使用方法](prompts/README.md) · [默写单](prompts/homework/dictation.md) · [复习单](prompts/homework/review.md)
-
-打开对应文件，复制代码框，连同作业发给任意 AI。已连接仓库的 AI 可以直接按提示词名称读取最新版。
+[词条库](vocabulary/entries/) · [句子解析](vocabulary/sentences/) · [学习日志](vocabulary/log/) · [批量输入](vocabulary/inbox.md)
 
 ## 双语阅读
 
@@ -23,41 +23,8 @@
 
 HTML 文件可下载后用浏览器打开；GitHub 文件页主要展示源码。
 
-## 你怎么用
+## AI 新闻
 
-| 你输入 | 会发生什么 |
-|--------|------------|
-| `deploy`（单词） | 按四块解析，写入 `vocabulary/entries/deploy.md`，并更新总表 |
-| 一整句英文 | 逐词翻译 + 语法拆解；**只把较难的词**写入词库 |
-| 线上词列表 | 贴到 `vocabulary/inbox.md`，或丢给 AI 说「入库」 |
-| 「生成今天的 AI 新闻」 | 用已学词改写，存到 `news/` |
+输入“生成今天的 AI 新闻”，按 [Agent 说明](AGENTS.md) 使用已学词改写，存入 [news](news/)。
 
-## 单词四块（必做）
-
-1. 词根  
-2. 高频常用意思  
-3. 常用短语  
-4. 常用句子（逐词翻译 + 语法拆解）
-
-## 句子规则
-
-- 每个词都翻译（为了读懂句子）  
-- **入库只挑难词**，不把所有词写进 `entries/`
-
-完整说明：[vocabulary/METHOD.md](vocabulary/METHOD.md)
-
-## 目录
-
-```
-vocabulary/
-  METHOD.md           ← 解析逻辑（给 AI / 给人看）
-  words.md            ← 单词索引
-  entries/<word>.md   ← 每个单词完整解析
-  sentences/          ← 复杂句子存档（可选）
-  inbox.md            ← 线上词粘贴
-  log/                ← 按日记录
-reading/              ← 双语长文与阅读目录
-news/                 ← 每日 AI 新闻
-templates/            ← 格式模板
-.cursor/rules/        ← 打开项目自动生效的规则
-```
+[模板](templates/) · [Cursor 规则](.cursor/rules/english-learning.mdc)

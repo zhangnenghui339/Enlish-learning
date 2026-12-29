@@ -5,7 +5,9 @@ alwaysApply: true
 
 # English Learning — 默认行为
 
-本仓库是英语学习项目。用户打开项目后**直接输入单词或句子**，即按下面执行，无需再确认格式。
+先按 `AGENTS.md` 分流。作业与提示词请求查 `prompts/README.md` 和对应提示词，不触发入库。翻译与易忘词从 `translation/README.md` 进入。“只翻译”不写入。易忘标记、抽查、掌握反馈按 `translation/review.md` 处理，优先于下方普通查词流程。再次查词保留原掌握状态。
+
+用户打开项目后**直接输入单词或句子**，即按下面执行，无需再确认格式。
 
 权威说明：`vocabulary/METHOD.md`  
 模板：`templates/word-entry.md`、`templates/sentence-entry.md`
@@ -49,7 +51,7 @@ alwaysApply: true
 
 原子意思写法：英文描述「动起来/性状什么样」，中文描述「看起来是哪一类」；同一原子套不同对象，中文才拆成不同词。只写真词源，假亲戚单独标明。示范见 `vocabulary/entries/plane.md`。
 
-来源默认 `chat`；从 inbox/线上粘贴则用 `online`；掌握默认 `new`。
+来源默认 `chat`；从 inbox/线上粘贴则用 `online`；仅新词掌握默认 `new`。
 
 ---
 

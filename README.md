@@ -10,6 +10,12 @@
 
 打开本项目 → 在对话里**直接输入单词或句子** → AI 按固定逻辑解析并写入 `vocabulary/`。
 
+## 作业提示词
+
+[全部提示词与使用方法](prompts/README.md) · [默写单](prompts/homework/dictation.md) · [复习单](prompts/homework/review.md)
+
+打开对应文件，复制代码框，连同作业发给任意 AI。已连接仓库的 AI 可以直接按提示词名称读取最新版。
+
 ## 双语阅读
 
 - [双语文章目录](reading/README.md)
